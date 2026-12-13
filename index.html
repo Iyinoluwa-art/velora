@@ -1,0 +1,839 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="VELORA — Timeless luxury fashion, handbags, shoes, watches, accessories and beauty. Discover your style.">
+
+    <meta name="theme-color" content="#171613">
+
+    <title>VELORA | Timeless Luxury. Modern You.</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-theme="ivory">
+
+    <!-- ANNOUNCEMENT BAR -->
+
+    <div class="announcement">
+        A considered collection of timeless pieces · Welcome to VELORA
+    </div>
+
+
+    <!-- HEADER / NAVIGATION -->
+
+    <header class="site-header">
+
+        <a class="brand" href="#home">
+            VELORA<span>.</span>
+        </a>
+
+        <button
+            class="menu-toggle"
+            id="menuToggle"
+            aria-label="Open navigation"
+            aria-expanded="false"
+        >
+            ☰
+        </button>
+
+        <nav id="mainNav">
+            <a href="#home">Home</a>
+            <a href="#shop">Shop</a>
+            <a href="#story">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+
+            <button class="icon-btn" id="searchFocus" aria-label="Search products">
+                ⌕
+            </button>
+
+            <button class="icon-btn" id="cartOpen" aria-label="Open shopping bag">
+                Bag <span class="count" id="cartCount">0</span>
+            </button>
+
+            <button class="account-btn" id="accountOpen">
+                Sign in
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main>
+
+
+        <!-- HOMEPAGE HERO -->
+
+        <section class="hero" id="home">
+
+            <div class="hero-copy">
+
+                <p class="eyebrow">
+                    THE VELORA EDIT · EST. 2026
+                </p>
+
+                <h1>
+                    Timeless Luxury.<br>
+                    <em>Modern You.</em>
+                </h1>
+
+                <p>
+                    Discover considered fashion, elegant accessories
+                    and everyday icons designed to make every moment
+                    feel extraordinary.
+                </p>
+
+                <a class="primary-btn" href="#shop">
+                    Explore the collection <span>→</span>
+                </a>
+
+                <div class="hero-note">
+                    <span>✦</span>
+                    Thoughtful style. Lasting confidence.
+                </div>
+
+            </div>
+
+            <div
+                class="hero-image"
+                role="img"
+                aria-label="Luxury fashion editorial"
+            ></div>
+
+        </section>
+
+
+        <!-- FIVE COLOUR THEMES -->
+
+        <section class="theme-section">
+
+            <div>
+
+                <p class="eyebrow">
+                    YOUR VELORA EXPERIENCE
+                </p>
+
+                <h2>
+                    Choose your <em>colour story.</em>
+                </h2>
+
+            </div>
+
+            <div class="theme-options">
+
+                <button class="theme-choice" data-theme-choice="ivory">
+                    <i class="swatch ivory"></i>
+                    <span>Ivory & Champagne</span>
+                </button>
+
+                <button class="theme-choice" data-theme-choice="midnight">
+                    <i class="swatch midnight"></i>
+                    <span>Midnight Black & Gold</span>
+                </button>
+
+                <button class="theme-choice" data-theme-choice="emerald">
+                    <i class="swatch emerald"></i>
+                    <span>Emerald Green & Cream</span>
+                </button>
+
+                <button class="theme-choice" data-theme-choice="rose">
+                    <i class="swatch rose"></i>
+                    <span>Rose & Cocoa</span>
+                </button>
+
+                <button class="theme-choice" data-theme-choice="ocean">
+                    <i class="swatch ocean"></i>
+                    <span>Ocean Blue & Silver</span>
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- PRODUCT CATEGORIES -->
+
+        <section class="category-section">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <p class="eyebrow">
+                        CURATED FOR YOU
+                    </p>
+
+                    <h2>
+                        Shop by <em>category</em>
+                    </h2>
+
+                </div>
+
+                <a href="#shop" class="text-link">
+                    View all products →
+                </a>
+
+            </div>
+
+            <div class="category-grid">
+
+                <button class="category-tile" data-category="Clothing">
+                    <span>01</span>
+                    <strong>Clothing</strong>
+                    <small>Elevated essentials</small>
+                </button>
+
+                <button class="category-tile" data-category="Handbags">
+                    <span>02</span>
+                    <strong>Handbags</strong>
+                    <small>Carry your confidence</small>
+                </button>
+
+                <button class="category-tile" data-category="Shoes">
+                    <span>03</span>
+                    <strong>Shoes</strong>
+                    <small>Every step, considered</small>
+                </button>
+
+                <button class="category-tile" data-category="Watches">
+                    <span>04</span>
+                    <strong>Watches</strong>
+                    <small>Time in good taste</small>
+                </button>
+
+                <button class="category-tile" data-category="Accessories">
+                    <span>05</span>
+                    <strong>Accessories</strong>
+                    <small>The finishing touch</small>
+                </button>
+
+                <button class="category-tile" data-category="Beauty">
+                    <span>06</span>
+                    <strong>Beauty</strong>
+                    <small>Your daily ritual</small>
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- SHOP / 60 PRODUCT CATALOGUE -->
+
+        <section class="shop-section" id="shop">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <p class="eyebrow">
+                        THE COLLECTION
+                    </p>
+
+                    <h2>
+                        Pieces to <em>treasure</em>
+                    </h2>
+
+                    <p class="section-sub">
+                        Explore our 60-piece curated catalogue.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- SEARCH, CATEGORY FILTER AND SORT -->
+
+            <div class="shop-controls">
+
+                <label class="search-box">
+
+                    <span>⌕</span>
+
+                    <input
+                        id="searchInput"
+                        type="search"
+                        placeholder="Search products, styles, categories…"
+                        aria-label="Search products"
+                    >
+
+                </label>
+
+                <select id="categoryFilter" aria-label="Filter by category">
+
+                    <option value="All">All categories</option>
+                    <option value="Clothing">Clothing</option>
+                    <option value="Handbags">Handbags</option>
+                    <option value="Shoes">Shoes</option>
+                    <option value="Watches">Watches</option>
+                    <option value="Accessories">Accessories</option>
+                    <option value="Beauty">Beauty</option>
+
+                </select>
+
+                <select id="sortFilter" aria-label="Sort products">
+
+                    <option value="featured">Featured</option>
+                    <option value="low">Price: low to high</option>
+                    <option value="high">Price: high to low</option>
+                    <option value="az">Name: A to Z</option>
+
+                </select>
+
+            </div>
+
+            <p class="results-line" id="resultsLine">
+                Showing 60 products
+            </p>
+
+            <!-- PRODUCTS GENERATED BY JAVASCRIPT -->
+
+            <div class="product-grid" id="productGrid"></div>
+
+            <button class="outline-btn load-more" id="loadMore">
+                Show more products
+            </button>
+
+        </section>
+
+
+        <!-- PROMOTIONAL SECTION -->
+
+        <section class="promo">
+
+            <div>
+
+                <p class="eyebrow">
+                    THE ART OF EVERYDAY LUXURY
+                </p>
+
+                <h2>
+                    Find your style.<br>
+                    <em>Own your moment.</em>
+                </h2>
+
+                <p>
+                    Thoughtfully selected pieces for the wardrobe,
+                    the journey and everything in between.
+                </p>
+
+            </div>
+
+            <a href="#shop" class="primary-btn">
+                Shop VELORA →
+            </a>
+
+        </section>
+
+
+        <!-- ABOUT US -->
+
+        <section class="story-section" id="story">
+
+            <div
+                class="story-image"
+                role="img"
+                aria-label="Elegant fashion details"
+            ></div>
+
+            <div class="story-copy">
+
+                <p class="eyebrow">
+                    OUR STORY
+                </p>
+
+                <h2>
+                    Luxury is a feeling.<br>
+                    <em>Style is your story.</em>
+                </h2>
+
+                <p>
+                    VELORA is a fashion and lifestyle concept built
+                    around timeless design, personal expression and
+                    the joy of discovering pieces that feel
+                    unmistakably yours.
+                </p>
+
+                <p>
+                    Our mission is to make elevated style approachable
+                    through a thoughtfully curated catalogue and a
+                    polished, welcoming shopping experience.
+                </p>
+
+                <p>
+                    Our vision is a connected world where confidence
+                    and creativity have no borders.
+                </p>
+
+                <div class="values">
+
+                    <span>✦ Considered style</span>
+                    <span>✦ Personal expression</span>
+                    <span>✦ Customer-first service</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- WHY CHOOSE US -->
+
+        <section class="benefits">
+
+            <article>
+
+                <span>✧</span>
+
+                <h3>
+                    Curated collection
+                </h3>
+
+                <p>
+                    Fashion and lifestyle finds selected
+                    for a polished look.
+                </p>
+
+            </article>
+
+            <article>
+
+                <span>◇</span>
+
+                <h3>
+                    International style
+                </h3>
+
+                <p>
+                    Prices are displayed in Nigerian naira
+                    and US dollars.
+                </p>
+
+            </article>
+
+            <article>
+
+                <span>♡</span>
+
+                <h3>
+                    Personal shopping bag
+                </h3>
+
+                <p>
+                    Your bag stays saved on this device
+                    between visits.
+                </p>
+
+            </article>
+
+        </section>
+
+
+        <!-- NEWSLETTER -->
+
+        <section class="newsletter">
+
+            <p class="eyebrow">
+                A LITTLE VELORA IN YOUR INBOX
+            </p>
+
+            <h2>
+                Join our <em>inner circle.</em>
+            </h2>
+
+            <p>
+                Get collection updates and a little inspiration
+                for your next look.
+            </p>
+
+            <form id="newsletterForm">
+
+                <input
+                    type="email"
+                    id="newsletterEmail"
+                    placeholder="Your email address"
+                    required
+                    aria-label="Email address"
+                >
+
+                <button class="primary-btn" type="submit">
+                    Subscribe →
+                </button>
+
+            </form>
+
+            <p
+                class="form-message"
+                id="newsletterMessage"
+                aria-live="polite"
+            ></p>
+
+        </section>
+
+
+        <!-- CONTACT US -->
+
+        <section class="contact-section" id="contact">
+
+            <div>
+
+                <p class="eyebrow">
+                    WE’RE HERE TO HELP
+                </p>
+
+                <h2>
+                    Let’s talk <em>VELORA.</em>
+                </h2>
+
+                <p>
+                    Questions about an item, an order or a collaboration?
+                    Send us a message and our team will be happy to help.
+                </p>
+
+                <div class="contact-details">
+
+                    <p>
+                        <strong>Email</strong>
+                        <a href="mailto:velora@gmail.com">
+                            velora@gmail.com
+                        </a>
+                    </p>
+
+                    <p>
+                        <strong>Phone</strong>
+                        <a href="tel:+2348036612554">
+                            08036612554
+                        </a>
+                    </p>
+
+                    <p>
+                        <strong>Locations</strong>
+                        Victoria Island, Lagos, Nigeria · Houston · London
+                    </p>
+
+                    <p>
+                        <strong>Company</strong>
+                        VELORA fashion company
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- CONTACT FORM -->
+
+            <form class="contact-form" id="contactForm">
+
+                <label>
+                    Your name
+
+                    <input
+                        name="name"
+                        required
+                        minlength="2"
+                        placeholder="Full name"
+                    >
+                </label>
+
+                <label>
+                    Email address
+
+                    <input
+                        name="email"
+                        type="email"
+                        required
+                        placeholder="you@example.com"
+                    >
+                </label>
+
+                <label>
+                    Subject
+
+                    <input
+                        name="subject"
+                        required
+                        placeholder="How can we help?"
+                    >
+                </label>
+
+                <label>
+                    Message
+
+                    <textarea
+                        name="message"
+                        rows="4"
+                        required
+                        minlength="10"
+                        placeholder="Write your message…"
+                    ></textarea>
+                </label>
+
+                <button class="primary-btn" type="submit">
+                    Prepare email →
+                </button>
+
+                <p
+                    class="form-message"
+                    id="contactMessage"
+                    aria-live="polite"
+                ></p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <a class="brand" href="#home">
+            VELORA<span>.</span>
+        </a>
+
+        <p>
+            Timeless Luxury. Modern You.
+        </p>
+
+        <div>
+
+            <a href="#shop">Shop</a>
+            <a href="#story">About</a>
+            <a href="#contact">Contact</a>
+
+        </div>
+
+        <small>
+            © <span id="year"></span>
+            VELORA fashion company.
+            Catalogue imagery is served from Unsplash.
+            Demo storefront; orders are enquiries, not confirmed purchases.
+        </small>
+
+    </footer>
+
+
+    <!-- SCREEN OVERLAY -->
+
+    <div class="overlay" id="overlay"></div>
+
+
+    <!-- SHOPPING CART DRAWER -->
+
+    <aside class="drawer" id="cartDrawer" aria-label="Shopping bag">
+
+        <div class="drawer-head">
+
+            <h2>
+                Your shopping bag
+            </h2>
+
+            <button class="close-btn" data-close>
+                ×
+            </button>
+
+        </div>
+
+        <div id="cartItems" class="cart-items"></div>
+
+        <div class="cart-bottom">
+
+            <div class="cart-total">
+
+                <span>
+                    Subtotal
+                </span>
+
+                <strong id="cartSubtotal">
+                    ₦0 / $0
+                </strong>
+
+            </div>
+
+            <p class="tiny">
+                Final shipping and availability are confirmed
+                by our team.
+            </p>
+
+            <button class="primary-btn full" id="checkoutOpen">
+                Continue to checkout →
+            </button>
+
+            <button class="text-link full" data-close>
+                Continue shopping
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- ACCOUNT SIGN-IN DIALOG -->
+
+    <dialog id="accountDialog" class="dialog">
+
+        <button class="close-btn dialog-close" data-dialog-close>
+            ×
+        </button>
+
+        <p class="eyebrow">
+            YOUR VELORA ACCOUNT
+        </p>
+
+        <h2>
+            Welcome <em>back.</em>
+        </h2>
+
+        <p class="tiny">
+            Demo sign-in saves your shopping bag to this browser
+            under your email. It is not a secure server account.
+        </p>
+
+        <form id="accountForm">
+
+            <label>
+                Email address
+
+                <input
+                    type="email"
+                    id="accountEmail"
+                    required
+                    placeholder="you@example.com"
+                >
+            </label>
+
+            <button class="primary-btn full" type="submit">
+                Sign in / create demo account
+            </button>
+
+        </form>
+
+        <p class="form-message" id="accountMessage"></p>
+
+        <button class="text-link" id="signOut">
+            Sign out
+        </button>
+
+    </dialog>
+
+
+    <!-- CHECKOUT ENQUIRY DIALOG -->
+
+    <dialog id="checkoutDialog" class="dialog">
+
+        <button class="close-btn dialog-close" data-dialog-close>
+            ×
+        </button>
+
+        <p class="eyebrow">
+            ORDER ENQUIRY
+        </p>
+
+        <h2>
+            Almost <em>yours.</em>
+        </h2>
+
+        <p class="tiny">
+            Submit your details to prepare an order enquiry email
+            to VELORA. No payment is taken and your order is not
+            confirmed until the team responds.
+        </p>
+
+        <form id="checkoutForm">
+
+            <label>
+                Full name
+
+                <input name="name" required>
+            </label>
+
+            <label>
+                Email
+
+                <input name="email" type="email" required>
+            </label>
+
+            <label>
+                Phone
+
+                <input name="phone" required>
+            </label>
+
+            <label>
+                Delivery address
+
+                <textarea name="address" rows="3" required></textarea>
+            </label>
+
+            <label>
+                Country
+
+                <input
+                    name="country"
+                    required
+                    placeholder="Country of delivery"
+                >
+            </label>
+
+            <label>
+                Preferred currency
+
+                <select name="currency">
+                    <option>NGN (₦)</option>
+                    <option>USD ($)</option>
+                </select>
+            </label>
+
+            <button class="primary-btn full" type="submit">
+                Prepare order email →
+            </button>
+
+        </form>
+
+        <p class="form-message" id="checkoutMessage"></p>
+
+    </dialog>
+
+
+    <!-- PRODUCT DETAILS DIALOG -->
+
+    <dialog id="productDialog" class="dialog">
+
+        <button class="close-btn dialog-close" data-dialog-close>
+            ×
+        </button>
+
+        <div id="productDetail"></div>
+
+    </dialog>
+
+
+    <!-- TOAST NOTIFICATIONS -->
+
+    <div class="toast" id="toast" aria-live="polite"></div>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
